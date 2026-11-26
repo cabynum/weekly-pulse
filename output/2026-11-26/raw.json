@@ -1,0 +1,195 @@
+{
+  "report": {
+    "report_path": "reports/AAET_Weekly_Status_-_Week_of_Oct_30,_2026.md",
+    "dp_section": "",
+    "exec_summary": ""
+  },
+  "github": {
+    "team_prs": [
+      {
+        "number": 128,
+        "title": "Add policy document conversion pipeline with VLM artifact interpretation",
+        "url": "https://github.com/opendatahub-io/data-processing/pull/128",
+        "author": "alinaryan",
+        "is_team_member": true,
+        "merged_at": "2026-11-19T19:30:43Z"
+      },
+      {
+        "number": 228,
+        "title": "build(odh): bump bundled Spark to 4.2.1 and Java to 21",
+        "url": "https://github.com/opendatahub-io/spark-operator/pull/228",
+        "author": "shruthis4",
+        "is_team_member": true,
+        "merged_at": "2026-11-19T19:53:20Z"
+      },
+      {
+        "number": 3304,
+        "title": "Improve kustomize config and RBAC role definitions",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3304",
+        "author": "alinaryan",
+        "is_team_member": true,
+        "merged_at": "2026-11-20T22:38:56Z"
+      },
+      {
+        "number": 3303,
+        "title": "Add documentation comments and update .gitignore",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3303",
+        "author": "alinaryan",
+        "is_team_member": true,
+        "merged_at": "2026-11-20T22:37:35Z"
+      }
+    ],
+    "external_prs": [
+      {
+        "number": 3311,
+        "title": "fix(controller): pass message format as the event note, not the action",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3311",
+        "author": "ArnabDutta01",
+        "is_team_member": false,
+        "merged_at": "2026-11-25T18:33:31Z"
+      },
+      {
+        "number": 3322,
+        "title": "fix(controller): enqueue informer events without rate limiting",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3322",
+        "author": "BigSmoKe07",
+        "is_team_member": false,
+        "merged_at": "2026-11-25T17:38:19Z"
+      },
+      {
+        "number": 3336,
+        "title": "fix first contributor github action",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3336",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-11-25T17:12:49Z"
+      },
+      {
+        "number": 3318,
+        "title": "docs: document default Spark UI ingress TLS settings",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3318",
+        "author": "wozhenbang2004",
+        "is_team_member": false,
+        "merged_at": "2026-11-24T21:53:42Z"
+      },
+      {
+        "number": 3328,
+        "title": "chore(deps): bump the minor-and-patch group with 5 updates",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3328",
+        "author": "dependabot[bot]",
+        "is_team_member": false,
+        "merged_at": "2026-11-24T17:01:21Z"
+      },
+      {
+        "number": 3333,
+        "title": "fix(controller): check the kube config error before using the config",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3333",
+        "author": "bhavishyajain545",
+        "is_team_member": false,
+        "merged_at": "2026-11-23T18:34:03Z"
+      },
+      {
+        "number": 3331,
+        "title": "chore(ci): add CodeRabbit configuration",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3331",
+        "author": "tariq-hasan",
+        "is_team_member": false,
+        "merged_at": "2026-11-21T14:10:53Z"
+      },
+      {
+        "number": 3316,
+        "title": "Group dependency updates",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3316",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-11-20T22:31:26Z"
+      },
+      {
+        "number": 3281,
+        "title": "chore(deps): bump k8s.io dependencies to v0.37",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3281",
+        "author": "yindia",
+        "is_team_member": false,
+        "merged_at": "2026-11-20T22:27:40Z"
+      },
+      {
+        "number": 3317,
+        "title": "Add Tariq to approvers list",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3317",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-11-20T21:45:27Z"
+      }
+    ],
+    "team_reviews": [
+      {
+        "pr_number": 231,
+        "pr_title": "feat(ci): onboard spark-operator to API contract checks",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/231",
+        "reviewer": "shruthis4",
+        "state": "COMMENTED",
+        "submitted_at": "2026-11-20T22:22:46Z"
+      },
+      {
+        "pr_number": 231,
+        "pr_title": "feat(ci): onboard spark-operator to API contract checks",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/231",
+        "reviewer": "Vedant-Deshpande",
+        "state": "COMMENTED",
+        "submitted_at": "2026-11-21T01:57:35Z"
+      },
+      {
+        "pr_number": 231,
+        "pr_title": "feat(ci): onboard spark-operator to API contract checks",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/231",
+        "reviewer": "alimaredia",
+        "state": "APPROVED",
+        "submitted_at": "2026-11-24T20:05:46Z"
+      }
+    ],
+    "closed_issues": [
+      {
+        "number": 3314,
+        "title": "SparkApplication state transitions can be delayed by up to 1000s because normal pod/CR events use AddRateLimited",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3314",
+        "closed_by": "donnyding"
+      },
+      {
+        "number": 3308,
+        "title": "SparkApplication events show only the app/pod name as message since v2.6.0 (format string passed as action)",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3308",
+        "closed_by": "ArnabDutta01"
+      },
+      {
+        "number": 3076,
+        "title": "Restore test coverage reporting to Kubeflow standards",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3076",
+        "closed_by": "vjanelle"
+      },
+      {
+        "number": 2558,
+        "title": "Document default ingress TLS configuration option",
+        "url": "https://github.com/kubeflow/spark-operator/issues/2558",
+        "closed_by": "nabuskey"
+      }
+    ],
+    "total_merged": 14
+  },
+  "jira": {
+    "completed": [],
+    "completed_external": [],
+    "in_progress": [],
+    "created": [],
+    "features": [],
+    "counts": {
+      "completed": 0,
+      "completed_total_on_component": 0,
+      "in_progress": 0,
+      "created": 0
+    }
+  },
+  "slack": {},
+  "sections_routed": [
+    "DATA_PROCESSING"
+  ]
+}

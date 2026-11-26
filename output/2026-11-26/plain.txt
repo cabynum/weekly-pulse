@@ -1,0 +1,6 @@
+**Data Processing** (Chris Bynum) - 0 issues completed
+
+Highlights:
+
+- Added a policy document conversion pipeline with VLM artifact interpretation to the ODH midstream data-processing repo, enabling automated ingestion and analysis of policy documents using vision-language models.
+- Approved onboarding the Spark Operator to API contract checks in ODH midstream CI, adding automated validation that operator API changes don't introduce breaking contract drift.
