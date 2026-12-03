@@ -1,0 +1,6 @@
+**Data Processing** (Chris Bynum) - 0 issues completed
+
+Highlights:
+
+The raw data this week contains no completed tickets, no team-authored PRs, no reviews, and no Slack activity to draw from. There is nothing new to report beyond what was published last week, and fabricating bullets would violate the accuracy guidelines.
+No output is generated for this cycle. If activity data becomes available (Jira exports, GitHub PR logs, Slack summaries), rerun the prompt with that input to produce a valid report.

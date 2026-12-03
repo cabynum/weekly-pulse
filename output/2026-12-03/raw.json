@@ -1,0 +1,71 @@
+{
+  "report": {
+    "report_path": "reports/AAET_Weekly_Status_-_Week_of_Oct_30,_2026.md",
+    "dp_section": "",
+    "exec_summary": ""
+  },
+  "github": {
+    "team_prs": [],
+    "external_prs": [
+      {
+        "number": 3341,
+        "title": "fix(deps): bump golang.org/x/net from 0.57.0 to 0.62.0",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3341",
+        "author": "atiasadir",
+        "is_team_member": false,
+        "merged_at": "2026-11-30T21:26:51Z"
+      },
+      {
+        "number": 3313,
+        "title": "Remove minikube usage",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3313",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-11-27T23:47:23Z"
+      },
+      {
+        "number": 3307,
+        "title": "chore(deps): bump tornado from 6.5.9 to 6.6.1 in /docs/website",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3307",
+        "author": "dependabot[bot]",
+        "is_team_member": false,
+        "merged_at": "2026-11-27T20:07:34Z"
+      },
+      {
+        "number": 3326,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 3 updates",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3326",
+        "author": "dependabot[bot]",
+        "is_team_member": false,
+        "merged_at": "2026-11-27T20:02:32Z"
+      }
+    ],
+    "team_reviews": [],
+    "closed_issues": [
+      {
+        "number": 3089,
+        "title": "Enable kubeflow/spark-operator repository in Coveralls",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3089",
+        "closed_by": "HarshPopat23"
+      }
+    ],
+    "total_merged": 4
+  },
+  "jira": {
+    "completed": [],
+    "completed_external": [],
+    "in_progress": [],
+    "created": [],
+    "features": [],
+    "counts": {
+      "completed": 0,
+      "completed_total_on_component": 0,
+      "in_progress": 0,
+      "created": 0
+    }
+  },
+  "slack": {},
+  "sections_routed": [
+    "DATA_PROCESSING"
+  ]
+}
