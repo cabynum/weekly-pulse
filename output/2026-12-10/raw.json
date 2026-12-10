@@ -1,0 +1,265 @@
+{
+  "report": {
+    "report_path": "reports/AAET_Weekly_Status_-_Week_of_Oct_30,_2026.md",
+    "dp_section": "",
+    "exec_summary": ""
+  },
+  "github": {
+    "team_prs": [
+      {
+        "number": 131,
+        "title": "Bound image-reference regex and add file size limit in policy pipeline",
+        "url": "https://github.com/opendatahub-io/data-processing/pull/131",
+        "author": "alinaryan",
+        "is_team_member": true,
+        "merged_at": "2026-12-09T20:58:16Z"
+      },
+      {
+        "number": 3302,
+        "title": "Fix Makefile: unit-test line continuation",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3302",
+        "author": "alinaryan",
+        "is_team_member": true,
+        "merged_at": "2026-12-03T20:29:55Z"
+      }
+    ],
+    "external_prs": [
+      {
+        "number": 3366,
+        "title": "fix(chart): drop commonName from the cert-manager webhook Certificate",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3366",
+        "author": "atiasadir",
+        "is_team_member": false,
+        "merged_at": "2026-12-09T20:08:19Z"
+      },
+      {
+        "number": 3364,
+        "title": "docs: fix the Helm value path for job namespaces in the benchmarking guide",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3364",
+        "author": "fjvbn2003",
+        "is_team_member": false,
+        "merged_at": "2026-12-09T21:18:26Z"
+      },
+      {
+        "number": 3360,
+        "title": "ci: approve fork workflow runs on pull request comments",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3360",
+        "author": "tariq-hasan",
+        "is_team_member": false,
+        "merged_at": "2026-12-09T19:45:26Z"
+      },
+      {
+        "number": 3356,
+        "title": "chore: prepare release v2.6.1",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3356",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-12-08T21:30:17Z"
+      },
+      {
+        "number": 3365,
+        "title": "[release-2.6] bump Go to 1.26.11 ",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3365",
+        "author": "nabuskey",
+        "is_team_member": false,
+        "merged_at": "2026-12-08T20:22:46Z"
+      },
+      {
+        "number": 3361,
+        "title": "chore(deps): bump Golang to version 1.26.11",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3361",
+        "author": "vikas-saxena02",
+        "is_team_member": false,
+        "merged_at": "2026-12-08T16:50:38Z"
+      },
+      {
+        "number": 3363,
+        "title": "[release-2.6] fix(controller): keep driver ingress service names within the DNS label limit",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3363",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-08T16:33:02Z"
+      },
+      {
+        "number": 3296,
+        "title": "fix(controller): keep driver ingress service names within the DNS label limit",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3296",
+        "author": "harshrajdebug",
+        "is_team_member": false,
+        "merged_at": "2026-12-05T18:05:27Z"
+      },
+      {
+        "number": 3337,
+        "title": "feat(chart): add namespaceOverride value",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3337",
+        "author": "atiasadir",
+        "is_team_member": false,
+        "merged_at": "2026-12-08T00:45:17Z"
+      },
+      {
+        "number": 3338,
+        "title": "chore: add agent resources and Copilot review instructions",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3338",
+        "author": "SoumaCloud",
+        "is_team_member": false,
+        "merged_at": "2026-12-07T23:39:35Z"
+      },
+      {
+        "number": 3362,
+        "title": "docs(readme): add v2.4.x\u2013v2.6.x to the version matrix",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3362",
+        "author": "tariq-hasan",
+        "is_team_member": false,
+        "merged_at": "2026-12-07T21:24:35Z"
+      },
+      {
+        "number": 3359,
+        "title": "ci: welcome new contributors on issues only",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3359",
+        "author": "tariq-hasan",
+        "is_team_member": false,
+        "merged_at": "2026-12-05T21:51:03Z"
+      },
+      {
+        "number": 3355,
+        "title": "[release-2.6] fix(controller): requeue terminated SparkApplication status conflicts quietly",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3355",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-04T19:29:40Z"
+      },
+      {
+        "number": 3323,
+        "title": "fix(controller): requeue terminated SparkApplication status conflicts quietly",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3323",
+        "author": "BigSmoKe07",
+        "is_team_member": false,
+        "merged_at": "2026-12-03T21:25:30Z"
+      },
+      {
+        "number": 3354,
+        "title": "[release-2.6] fix: serve metrics at the path set by --metrics-endpoint",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3354",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-04T19:06:41Z"
+      },
+      {
+        "number": 3353,
+        "title": "[release-2.6] fix(controller): pass message format as the event note, not the action",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3353",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-04T19:06:20Z"
+      },
+      {
+        "number": 3352,
+        "title": "[release-2.6] fix(controller): enqueue informer events without rate limiting",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3352",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-04T19:05:57Z"
+      },
+      {
+        "number": 3351,
+        "title": "[release-2.6] fix(controller): check the kube config error before using the config",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3351",
+        "author": "google-oss-robot",
+        "is_team_member": false,
+        "merged_at": "2026-12-04T19:03:47Z"
+      },
+      {
+        "number": 3329,
+        "title": "fix: serve metrics at the path set by --metrics-endpoint",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3329",
+        "author": "bhavishyajain545",
+        "is_team_member": false,
+        "merged_at": "2026-12-03T20:02:24Z"
+      },
+      {
+        "number": 3293,
+        "title": "Docs/rest submitter limitations",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3293",
+        "author": "vara-bonthu",
+        "is_team_member": false,
+        "merged_at": "2026-12-03T21:04:58Z"
+      },
+      {
+        "number": 3275,
+        "title": "fix(helm): allow the CRD upgrade hook to run under restricted Pod Security",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3275",
+        "author": "vikas-saxena02",
+        "is_team_member": false,
+        "merged_at": "2026-12-03T21:01:03Z"
+      },
+      {
+        "number": 3340,
+        "title": "feat!: remove client and in-cluster-client deploy modes",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3340",
+        "author": "vikas-saxena02",
+        "is_team_member": false,
+        "merged_at": "2026-12-03T20:46:35Z"
+      }
+    ],
+    "team_reviews": [
+      {
+        "pr_number": 131,
+        "pr_title": "Bound image-reference regex and add file size limit in policy pipeline",
+        "pr_url": "https://github.com/opendatahub-io/data-processing/pull/131",
+        "reviewer": "alimaredia",
+        "state": "APPROVED",
+        "submitted_at": "2026-12-09T20:57:32Z"
+      }
+    ],
+    "closed_issues": [
+      {
+        "number": 3349,
+        "title": "Go 1.25 EOL",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3349",
+        "closed_by": "cheemau"
+      },
+      {
+        "number": 3295,
+        "title": "SparkApplication with a 52+ character name and driverIngressOptions stays SUBMITTED forever",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3295",
+        "closed_by": "harshrajdebug"
+      },
+      {
+        "number": 3260,
+        "title": "Reuse the `spark-shell --remote` harness for the `SparkConnect` dependencies test",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3260",
+        "closed_by": "tariq-hasan"
+      },
+      {
+        "number": 3184,
+        "title": "Noisy \"the object has been modified\" reconciler errors when a SparkApplication completes",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3184",
+        "closed_by": "yizhang-zen"
+      },
+      {
+        "number": 3070,
+        "title": "Helm hook Job cannot run under restricted Pod Security admission",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3070",
+        "closed_by": "danish9039"
+      }
+    ],
+    "total_merged": 24
+  },
+  "jira": {
+    "completed": [],
+    "completed_external": [],
+    "in_progress": [],
+    "created": [],
+    "features": [],
+    "counts": {
+      "completed": 0,
+      "completed_total_on_component": 0,
+      "in_progress": 0,
+      "created": 0
+    }
+  },
+  "slack": {},
+  "sections_routed": [
+    "DATA_PROCESSING"
+  ]
+}
