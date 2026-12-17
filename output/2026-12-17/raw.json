@@ -1,0 +1,184 @@
+{
+  "report": {
+    "report_path": "reports/AAET_Weekly_Status_-_Week_of_Oct_30,_2026.md",
+    "dp_section": "",
+    "exec_summary": ""
+  },
+  "github": {
+    "team_prs": [],
+    "external_prs": [
+      {
+        "number": 132,
+        "title": "Remove unused EC2 runner workflows",
+        "url": "https://github.com/opendatahub-io/data-processing/pull/132",
+        "author": "ktdreyer",
+        "is_team_member": false,
+        "merged_at": "2026-12-17T15:01:08Z"
+      },
+      {
+        "number": 241,
+        "title": "chore: run fullsend repos install for spark-operator",
+        "url": "https://github.com/opendatahub-io/spark-operator/pull/241",
+        "author": "RobuRishabh",
+        "is_team_member": false,
+        "merged_at": "2026-12-16T22:30:35Z"
+      },
+      {
+        "number": 239,
+        "title": "Add repo yaml to exclude",
+        "url": "https://github.com/opendatahub-io/spark-operator/pull/239",
+        "author": "RobuRishabh",
+        "is_team_member": false,
+        "merged_at": "2026-12-16T16:09:07Z"
+      },
+      {
+        "number": 238,
+        "title": "Add repos.yaml for fullsend",
+        "url": "https://github.com/opendatahub-io/spark-operator/pull/238",
+        "author": "fullsend-bot",
+        "is_team_member": false,
+        "merged_at": "2026-12-15T17:32:28Z"
+      },
+      {
+        "number": 3207,
+        "title": "fix(webhook): apply the JVM memory overhead factor to Scala apps in quota enforcement",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3207",
+        "author": "rishabhsai",
+        "is_team_member": false,
+        "merged_at": "2026-12-15T03:41:44Z"
+      },
+      {
+        "number": 3374,
+        "title": "fix(scheduledsparkapplication): keep the generated run label authoritative",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3374",
+        "author": "ViktorBystrov72",
+        "is_team_member": false,
+        "merged_at": "2026-12-15T02:15:07Z"
+      },
+      {
+        "number": 3211,
+        "title": "refactor: migrate Swagger generation to OpenAPI v3 builder",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3211",
+        "author": "Harsh-2005d",
+        "is_team_member": false,
+        "merged_at": "2026-12-12T23:12:44Z"
+      },
+      {
+        "number": 3258,
+        "title": "fix(webhook): parse memory values without a unit as MiB in quota enforcement",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3258",
+        "author": "parth-patel010",
+        "is_team_member": false,
+        "merged_at": "2026-12-12T20:51:43Z"
+      },
+      {
+        "number": 3250,
+        "title": "fix(scheduler): convert Spark memory units in PodGroup min resources",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3250",
+        "author": "syahra712",
+        "is_team_member": false,
+        "merged_at": "2026-12-12T16:53:44Z"
+      },
+      {
+        "number": 3375,
+        "title": "fix(scheduledsparkapplication): tolerate runs removed during history pruning",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3375",
+        "author": "ViktorBystrov72",
+        "is_team_member": false,
+        "merged_at": "2026-12-12T04:29:39Z"
+      },
+      {
+        "number": 3350,
+        "title": "docs: replace removed operator flags in TTL and quota enforcement guides",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3350",
+        "author": "ArnabDutta01",
+        "is_team_member": false,
+        "merged_at": "2026-12-12T00:14:28Z"
+      },
+      {
+        "number": 3367,
+        "title": "fix(chart): use full values paths in the PodMonitor error message",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3367",
+        "author": "fjvbn2003",
+        "is_team_member": false,
+        "merged_at": "2026-12-11T18:57:02Z"
+      }
+    ],
+    "team_reviews": [
+      {
+        "pr_number": 132,
+        "pr_title": "Remove unused EC2 runner workflows",
+        "pr_url": "https://github.com/opendatahub-io/data-processing/pull/132",
+        "reviewer": "alimaredia",
+        "state": "APPROVED",
+        "submitted_at": "2026-12-17T15:01:01Z"
+      },
+      {
+        "pr_number": 241,
+        "pr_title": "chore: run fullsend repos install for spark-operator",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/241",
+        "reviewer": "Vedant-Deshpande",
+        "state": "APPROVED",
+        "submitted_at": "2026-12-16T16:03:02Z"
+      },
+      {
+        "pr_number": 239,
+        "pr_title": "Add repo yaml to exclude",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/239",
+        "reviewer": "shruthis4",
+        "state": "APPROVED",
+        "submitted_at": "2026-12-15T18:22:56Z"
+      }
+    ],
+    "closed_issues": [
+      {
+        "number": 3257,
+        "title": "Resource quota enforcement rejects SparkApplications whose memory or memoryOverhead has no unit",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3257",
+        "closed_by": "parth-patel010"
+      },
+      {
+        "number": 3210,
+        "title": "Migrate Swagger generator script off k8s.io/kube-openapi/pkg/openapiconv",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3210",
+        "closed_by": "tariq-hasan"
+      },
+      {
+        "number": 3206,
+        "title": "ResourceQuota enforcement charges Scala apps the non-JVM memory overhead factor",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3206",
+        "closed_by": "rishabhsai"
+      },
+      {
+        "number": 3006,
+        "title": "Server-side authorization for spec.sparkConf keys",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3006",
+        "closed_by": "vjanelle"
+      },
+      {
+        "number": 1828,
+        "title": "The Driver in a Scheduled Spark Applications keeps getting stuck in ContainerCreating state due to missing ConfigMap",
+        "url": "https://github.com/kubeflow/spark-operator/issues/1828",
+        "closed_by": "mmm-micro"
+      }
+    ],
+    "total_merged": 12
+  },
+  "jira": {
+    "completed": [],
+    "completed_external": [],
+    "in_progress": [],
+    "created": [],
+    "features": [],
+    "counts": {
+      "completed": 0,
+      "completed_total_on_component": 0,
+      "in_progress": 0,
+      "created": 0
+    }
+  },
+  "slack": {},
+  "sections_routed": [
+    "DATA_PROCESSING"
+  ]
+}
