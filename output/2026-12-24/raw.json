@@ -1,0 +1,166 @@
+{
+  "report": {
+    "report_path": "reports/AAET_Weekly_Status_-_Week_of_Oct_30,_2026.md",
+    "dp_section": "",
+    "exec_summary": ""
+  },
+  "github": {
+    "team_prs": [],
+    "external_prs": [
+      {
+        "number": 3400,
+        "title": "fix(chart): remove metadata.namespace from cluster-scoped RBAC",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3400",
+        "author": "vikas-saxena02",
+        "is_team_member": false,
+        "merged_at": "2026-12-24T11:40:24Z"
+      },
+      {
+        "number": 3305,
+        "title": "chore(deps): bump soupsieve from 2.8.4 to 4.0 in /docs/website",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3305",
+        "author": "dependabot[bot]",
+        "is_team_member": false,
+        "merged_at": "2026-12-24T09:48:25Z"
+      },
+      {
+        "number": 3266,
+        "title": "chore(deps): bump docker/build-push-action from 6.19.2 to 7.4.0",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3266",
+        "author": "dependabot[bot]",
+        "is_team_member": false,
+        "merged_at": "2026-12-24T09:20:24Z"
+      },
+      {
+        "number": 3392,
+        "title": "test(controller): expect no Requeue from the webhook configuration reconcilers",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3392",
+        "author": "ANIRUDDH-001",
+        "is_team_member": false,
+        "merged_at": "2026-12-22T04:21:44Z"
+      },
+      {
+        "number": 3384,
+        "title": "fix: return when the execution time metric cannot be fetched",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3384",
+        "author": "bhavishyajain545",
+        "is_team_member": false,
+        "merged_at": "2026-12-21T21:30:56Z"
+      },
+      {
+        "number": 2997,
+        "title": "chore(controller): replace deprecated Result.Requeue with RequeueAfter",
+        "url": "https://github.com/kubeflow/spark-operator/pull/2997",
+        "author": "tariq-hasan",
+        "is_team_member": false,
+        "merged_at": "2026-12-21T20:50:58Z"
+      },
+      {
+        "number": 3388,
+        "title": "docs: fix duplicate and missing metrics in the Spark Application Metrics table",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3388",
+        "author": "amila-t-kumarasekara",
+        "is_team_member": false,
+        "merged_at": "2026-12-19T17:31:19Z"
+      },
+      {
+        "number": 3379,
+        "title": "chore(ci): use agent resources as CodeRabbit review guidelines",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3379",
+        "author": "SoumaCloud",
+        "is_team_member": false,
+        "merged_at": "2026-12-19T05:19:10Z"
+      },
+      {
+        "number": 3224,
+        "title": "fix:reject an invalid GPU spec in SparkApplication",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3224",
+        "author": "pratik-naik003",
+        "is_team_member": false,
+        "merged_at": "2026-12-19T03:48:20Z"
+      },
+      {
+        "number": 3345,
+        "title": "Build arm64 images on native arm64 runners instead of QEMU",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3345",
+        "author": "Sakibpedia",
+        "is_team_member": false,
+        "merged_at": "2026-12-18T14:37:50Z"
+      },
+      {
+        "number": 3382,
+        "title": "test(controller): add unit tests for webhook configuration controllers",
+        "url": "https://github.com/kubeflow/spark-operator/pull/3382",
+        "author": "vikas-saxena02",
+        "is_team_member": false,
+        "merged_at": "2026-12-18T14:03:52Z"
+      }
+    ],
+    "team_reviews": [
+      {
+        "pr_number": 231,
+        "pr_title": "feat(ci): onboard spark-operator to API contract checks",
+        "pr_url": "https://github.com/opendatahub-io/spark-operator/pull/231",
+        "reviewer": "shruthis4",
+        "state": "APPROVED",
+        "submitted_at": "2026-12-23T17:32:41Z"
+      }
+    ],
+    "closed_issues": [
+      {
+        "number": 3399,
+        "title": "Chart sets metadata.namespace on cluster-scoped ClusterRole/ClusterRoleBinding",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3399",
+        "closed_by": "vikas-saxena02"
+      },
+      {
+        "number": 3387,
+        "title": "docs: fix duplicate and missing metrics in the Spark Application Metrics table",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3387",
+        "closed_by": "amila-t-kumarasekara"
+      },
+      {
+        "number": 3344,
+        "title": "Build arm64 images on native GitHub arm64 runners instead of QEMU",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3344",
+        "closed_by": "tariq-hasan"
+      },
+      {
+        "number": 3332,
+        "title": "Add .agents resources and Copilot instructions",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3332",
+        "closed_by": "tariq-hasan"
+      },
+      {
+        "number": 3223,
+        "title": "fix: invalid GPU spec in SparkApplication is silently ignored",
+        "url": "https://github.com/kubeflow/spark-operator/issues/3223",
+        "closed_by": "pratik-naik003"
+      },
+      {
+        "number": 2991,
+        "title": "Use  RequeueAfter after instead of Requeue",
+        "url": "https://github.com/kubeflow/spark-operator/issues/2991",
+        "closed_by": "nabuskey"
+      }
+    ],
+    "total_merged": 11
+  },
+  "jira": {
+    "completed": [],
+    "completed_external": [],
+    "in_progress": [],
+    "created": [],
+    "features": [],
+    "counts": {
+      "completed": 0,
+      "completed_total_on_component": 0,
+      "in_progress": 0,
+      "created": 0
+    }
+  },
+  "slack": {},
+  "sections_routed": [
+    "DATA_PROCESSING"
+  ]
+}
